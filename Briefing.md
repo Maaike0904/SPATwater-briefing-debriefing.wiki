@@ -1,1 +1,3 @@
-l;mcd
+Maandag 25 september hebben we een briefing van Mees van Milligen de Wit (van SPATwater) gehad. Hierin heeft hij verteld wat hij graag met de huidige website wilt. Ik heb gevraagd waar hij de blog-posts terug wilde laten komen. Hier is hij later op teams op terug gekomen. Ook is er gevraagd naar de eventuele content. Ook hier heeft hij later content voor aangeleverd. Daarnaast heb ik ook nog gevraagd op wat voor manier hij graag de projecten zou willen laten zien. Hierbij gaf hij aan dat het hem leuk leek om met een soort landkaart te werken waarbij je letterlijk kunt zien op welke plekken ze aan projecten hebben gehouden.
+
+Na de briefing hebben we een debriefing gemaakt van alles wat hij verteld had, en de dingen die wij hebben gevraagd. Zo weten wij zeker of we alles goed hebben begrepen.
