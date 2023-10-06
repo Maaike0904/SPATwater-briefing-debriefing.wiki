@@ -1,3 +1,5 @@
+We hebben na de briefing met zijn allen aan de debriefing gewerkt. Deze is hieronder te lezen.
+
 ## Debriefing
 **Algemene informatie** <br>
 Naam: Amber, Zenit, Thomas, Maaike & Sanne <br>
